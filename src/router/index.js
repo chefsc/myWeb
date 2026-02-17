@@ -7,3 +7,4 @@ const router = createRouter({
 });
 export default router; //导出路由实例
 //写完这些之后去main.js里写import router from './router'
+//index打撒打算
